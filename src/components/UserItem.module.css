@@ -1,0 +1,38 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 1px 4px rgba(2,6,23,0.04);
+}
+
+.cell {
+  flex: 1;
+  min-width: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+}
+.btnEdit { 
+    background: #e0e7ff; 
+    color: #3730a3; 
+}
+.btnView { 
+    background: #ecfeff; 
+    color: #065f46; 
+}
+.btnDelete { 
+    background: #ffe4e6; 
+    color: #9f1239; 
+}
